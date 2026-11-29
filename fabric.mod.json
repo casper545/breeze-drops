@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "breezeloot",
+  "version": "${version}",
+  "name": "BreezeLoot",
+  "description": "Breezes drop 16 breeze rods per kill instead of their normal drops.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
